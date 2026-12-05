@@ -306,6 +306,9 @@ dd { color: var(--muted); margin: 0; }
 .article-checklist dt { font-weight: 700; }
 .article-checklist dd { margin: .1rem 0 .7rem; }
 .article-checklist dd:last-child { margin-bottom: 0; }
+.packing-slip-example { margin: 1.15rem 0; }
+.packing-slip-example img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .55rem; }
+.packing-slip-example figcaption { margin-top: .45rem; color: var(--muted); font-size: .875rem; }
 .article-related .button { margin-top: .25rem; }
 
 .blog .inner-heading { padding-block: clamp(1.4rem, 4vw, 2.75rem); }

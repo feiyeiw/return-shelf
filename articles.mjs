@@ -46,7 +46,7 @@ export const articles = {
   invoices: {
     slug: 'print-shopify-packing-slips',
     title: 'How to Print and Customize Packing Slips in Shopify',
-    description: 'Print one Shopify packing slip or a batch, edit the default template, and use a field checklist to test split shipments.',
+    description: 'Print Shopify packing slips individually or in bulk. Download a free Liquid template that shows the items and quantities packed in each shipment.',
     published: '2026-11-25',
     intro: 'Print a packing slip from an order in Shopify admin, or select several orders and print them together. To change the layout, edit your default packing slip template in Shipping and delivery. The slip lists what goes in the specific shipment, which matters when an order ships in more than one box.',
     sections: [
@@ -77,6 +77,22 @@ export const articles = {
         </dl>
         <p>For example, an order contains two large navy shirts and one cap. If you send one shirt today, today’s slip should show <strong>Navy Shirt · Large · Qty 1</strong>. When the rest ships, that slip should show the second shirt and the cap. In a native Shopify template, use <code>line_items_in_shipment</code> and <code>line_item.shipping_quantity</code> to show what was packed.</p>
         <p class="source-note"><a class="text-link" href="https://help.shopify.com/en/manual/fulfillment/managing-orders/printing-orders/packing-slip-variable-reference">Shopify’s packing slip variables</a></p>`,
+      },
+      {
+        id: 'free-packing-slip-template',
+        title: 'Free Shopify packing slip template',
+        body: `<p>Download a ready-to-paste Liquid template for Shopify’s built-in packing slips. It prints the order number, shipping address, SKUs, and quantity packed in the current shipment. Use the same layout for gift orders to keep prices off the slip.</p>
+        <p><a class="button" href="/assets/shopify-packing-slip.liquid" download>Download the Liquid template</a></p>
+        <ol>
+          <li>Open the downloaded <code>.liquid</code> file in a text editor and copy the entire file.</li>
+          <li>In Shopify admin, go to <strong>Settings → Shipping and delivery → Documents</strong>. Select <strong>Create document</strong>, then <strong>Packing slip</strong>. Name the template and replace the starter code with the code you copied.</li>
+          <li>Preview a regular shipment and a split shipment. Print or save a PDF at the paper size your team uses. Set this template as the default when the samples look right.</li>
+        </ol>
+        <figure class="packing-slip-example">
+          <a href="/assets/shopify-packing-slip-example.png" aria-label="Open the full-size packing slip example"><img src="/assets/shopify-packing-slip-example.png" width="760" height="450" alt="Sample packing slip for order CS-1042. The shipment contains one large navy T-shirt." loading="lazy" decoding="async"></a>
+          <figcaption>Sample order with fictional details. The first shipment contains one of the two T-shirts ordered. The printed quantity for this shipment is 1.</figcaption>
+        </figure>
+        <p class="source-note"><a class="text-link" href="https://help.shopify.com/en/manual/fulfillment/managing-orders/printing-orders/creating-document-templates">Shopify’s document template instructions</a></p>`,
       },
       {
         id: 'customize-the-template',

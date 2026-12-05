@@ -2,6 +2,10 @@
 
 An independent Shopify tool directory with five topics. The returns listings are in [directory.mjs](directory.mjs). The topic descriptions and other app listings are in [shopify.mjs](shopify.mjs). Each app page links to its Shopify source and official website. Each Commerce Shelf setup service counts as one entry in its topic.
 
+- [Commerce Shelf website](https://commerceshelf.com/)
+- [Print Shopify packing slips and download the free Liquid template](https://commerceshelf.com/guides/print-shopify-packing-slips/#free-packing-slip-template)
+- [Add a branded order tracking page to Shopify](https://commerceshelf.com/guides/shopify-branded-order-tracking-page/)
+
 ## Build and deploy
 
 Requires Node.js 22 or later.

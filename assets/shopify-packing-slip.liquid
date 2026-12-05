@@ -1,0 +1,100 @@
+{% comment %}
+  Commerce Shelf's Shopify packing slip template.
+  Use and adapt this template for your store.
+  https://commerceshelf.com/guides/print-shopify-packing-slips/#free-packing-slip-template
+{% endcomment %}
+
+<style>
+  .cs-slip {
+    max-width: 178mm;
+    margin: 0 auto;
+    color: #171717;
+    font: 11pt/1.45 Arial, sans-serif;
+    overflow-wrap: anywhere;
+  }
+
+  .cs-slip h1, .cs-slip h2, .cs-slip p { margin: 0; }
+  .cs-slip h1 { font-size: 23pt; line-height: 1.15; }
+  .cs-slip h2 { font-size: 11pt; }
+  .cs-slip address { font-style: normal; margin-top: 4pt; }
+  .cs-slip-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18pt;
+    padding-bottom: 13pt;
+    border-bottom: 2pt solid #171717;
+  }
+  .cs-slip-head > div { min-width: 0; }
+  .cs-slip .cs-slip-store { margin-top: 5pt; }
+  .cs-slip-order { text-align: right; }
+  .cs-slip-ship-to { margin-top: 17pt; }
+  .cs-slip-items { margin-top: 20pt; }
+  .cs-slip-items table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: 5pt; }
+  .cs-slip-items thead { display: table-header-group; }
+  .cs-slip-items tr { break-inside: avoid; page-break-inside: avoid; }
+  .cs-slip-items th, .cs-slip-items td { padding: 7pt 6pt; border-bottom: 1pt solid #c9c9c9; text-align: left; vertical-align: top; }
+  .cs-slip-items th { border-bottom-color: #171717; }
+  .cs-slip-items .cs-slip-sku { width: 24%; }
+  .cs-slip-items .cs-slip-qty { width: 19%; text-align: right; }
+  .cs-slip .cs-slip-partial { margin-top: 12pt; font-size: 10pt; }
+</style>
+
+<div class="cs-slip">
+  <header class="cs-slip-head">
+    <div>
+      <h1>Packing slip</h1>
+      <p class="cs-slip-store">{{ shop.name | escape }}</p>
+    </div>
+    <div class="cs-slip-order">
+      <p><strong>Order {{ order.name | escape }}</strong></p>
+      {% if order.created_at != blank %}
+        <p>{{ order.created_at | date: '%b %d, %Y' }}</p>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if shipping_address != blank %}
+    <section class="cs-slip-ship-to">
+      <h2>Ship to</h2>
+      <address>
+        {% if shipping_address.name != blank %}<p>{{ shipping_address.name | escape }}</p>{% endif %}
+        {% if shipping_address.company != blank %}<p>{{ shipping_address.company | escape }}</p>{% endif %}
+        {% if shipping_address.address1 != blank %}<p>{{ shipping_address.address1 | escape }}</p>{% endif %}
+        {% if shipping_address.address2 != blank %}<p>{{ shipping_address.address2 | escape }}</p>{% endif %}
+        {% if shipping_address.city != blank or shipping_address.province_code != blank or shipping_address.zip != blank %}
+          <p>{{ shipping_address.city | escape }} {{ shipping_address.province_code | escape }} {{ shipping_address.zip | escape }}</p>
+        {% endif %}
+        {% if shipping_address.country != blank %}<p>{{ shipping_address.country | escape }}</p>{% endif %}
+      </address>
+    </section>
+  {% endif %}
+
+  <section class="cs-slip-items">
+    <h2>Items in this shipment</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Item</th>
+          <th scope="col" class="cs-slip-sku">SKU</th>
+          <th scope="col" class="cs-slip-qty">Packed qty</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for line_item in line_items_in_shipment %}
+          {% if line_item.shipping_quantity > 0 %}
+            <tr>
+              <td>{{ line_item.title | escape }}</td>
+              <td>{% if line_item.sku != blank %}{{ line_item.sku | escape }}{% endif %}</td>
+              <td class="cs-slip-qty">{{ line_item.shipping_quantity }}</td>
+            </tr>
+          {% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  {% unless includes_all_line_items_in_order %}
+    <p class="cs-slip-partial">Partial shipment. This slip lists the items packed in this shipment.</p>
+  {% endunless %}
+</div>
