@@ -103,7 +103,10 @@ export const tools = [
     id: 'returnzap', category: 'logistics', name: 'ReturnZap',
     summary: 'Create return labels through connected carriers and process exchanges or store credit from the same workflow.',
     audience: 'Operations teams looking to reduce manual label creation while keeping exchanges and credits in one place.',
-    pricing: { from: 39, to: 69 },
+    pricing: {
+      from: 39, reviewed: '2026-12-06',
+      note: 'The Pro plan starts at US$39 per month and Advanced at US$69 per month on the Shopify App Store. Each starting tier covers up to 50 returns per month. ReturnZap offers higher-volume tiers and charges for additional returns.',
+    },
     website: 'https://returnzap.com/', listing: 'returnzap',
     tags: ['Return labels', 'Carrier integrations', 'Store credit'], sponsored: false,
   },

@@ -46,7 +46,11 @@ export const additionalTools = [
     id: 'cwill-tracking', topic: 'tracking', name: 'CWILL Order Tracking',
     summary: 'Add a branded order-tracking page and send shipping updates as packages move.',
     audience: 'Stores that want customers to look up orders on the storefront and receive routine shipment updates.',
-    pricing: { free: 'plan', from: 11, to: 479 }, website: 'https://www.cwill.com/products/order-tracking/', listing: 'parcelpanel',
+    pricing: {
+      free: 'plan', from: 11, reviewed: '2026-12-06',
+      note: 'The free plan includes a branded tracking page and covers up to 20 orders per month. Essential includes shipping notifications and 200 orders per month for US$11. CWILL lists higher-volume tiers on its site.',
+    },
+    website: 'https://www.cwill.com/products/order-tracking/', listing: 'parcelpanel',
     tags: ['Branded tracking', 'Shipment updates', 'Order lookup'], sponsored: false,
   },
   {
@@ -120,7 +124,11 @@ export const additionalTools = [
     id: 'order-printer-pro', topic: 'invoices', name: 'Order Printer Pro',
     summary: 'Generate and email branded invoices, quotes, and packing slips or print them in bulk.',
     audience: 'Shopify stores that need automated invoices and bulk printing for fulfillment.',
-    pricing: { free: 'install', from: 10, to: 40 }, website: 'https://get.orderprinterpro.com/', listing: 'order-printer-pro',
+    pricing: {
+      free: 'plan', from: 10, to: 80, reviewed: '2026-12-06',
+      note: 'The free plan covers up to 50 orders per month. The Enterprise plan covers stores with 10,001 or more monthly orders.',
+    },
+    website: 'https://get.orderprinterpro.com/', listing: 'order-printer-pro',
     tags: ['PDF invoices', 'Packing slips', 'Bulk printing'], sponsored: false,
   },
   {
@@ -187,7 +195,11 @@ export const additionalTools = [
     id: 'pickeasy', topic: 'local-delivery', name: 'Pickup Delivery Date Pickeasy',
     summary: 'Schedule local pickup or delivery with order limits, blackout dates, and postal-code rules.',
     audience: 'Small retailers that need to limit slot capacity or coordinate schedules across multiple locations.',
-    pricing: { free: 'plan', from: 9.99, to: 29.99 }, website: 'https://www.logbase.io/', listing: 'order-delivery-date-time',
+    pricing: {
+      free: 'plan', from: 9.99, to: 59.99, reviewed: '2026-12-06',
+      note: 'The free plan covers one location and up to 10 total store orders per month. Logbase lists its Custom tier for stores with more than 20 locations.',
+    },
+    website: 'https://www.logbase.io/', listing: 'order-delivery-date-time',
     tags: ['Order limits', 'Blackout dates', 'Multiple locations'], sponsored: false,
   },
 ];
