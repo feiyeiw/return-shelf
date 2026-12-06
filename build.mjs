@@ -516,6 +516,8 @@ for (const tool of tools) {
   const trail = [...(category ? categoryTrail(tool.category) : topicTrail(topicId)), [tool.name, toolUrl(tool.id)]];
   const source = [`${tool.name} on the Shopify App Store`, listingUrl(tool)];
   const specific = toolQuestions[tool.id];
+  const pricingReviewed = tool.pricing?.reviewed ?? reviewed;
+  const pricingReviewedLabel = new Date(pricingReviewed).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
   const appQuestions = [
     ...(specific ? [[...specific, source]] : []),
     [`How much does ${tool.name} cost?`, pricingAnswer(tool), source],
@@ -543,7 +545,7 @@ for (const tool of tools) {
           <div class="tool-actions">
             <a class="button" href="${escape(tool.website)}">Visit official website</a>
             <a class="text-link" href="${escape(listingUrl(tool))}">Shopify App Store listing</a>
-            <p class="source-note">Pricing checked <time datetime="${reviewed}">November 21, 2026</time>. Usage and carrier fees may apply.</p>
+            <p class="source-note">Pricing checked <time datetime="${pricingReviewed}">${pricingReviewedLabel}</time>. Usage and carrier fees may apply.</p>
           </div>
         </section>
         <dl class="details tool-facts">

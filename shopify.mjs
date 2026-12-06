@@ -95,7 +95,11 @@ export const additionalTools = [
     id: 'timesact', topic: 'preorders', name: 'Timesact',
     summary: 'Automate preorder offers and notify people on a waitlist when products are restocked.',
     audience: 'Small teams managing limited launches, backorders, or upcoming stock arrivals.',
-    pricing: { free: 'conditional', from: 5, to: 23, note: 'The free plan is listed for new users. Usage-based charges may apply on Flex plans.' }, website: 'https://timesact.com', listing: 'timesact-discount-pre-order',
+    pricing: {
+      free: 'conditional', from: 7.49, to: 57, reviewed: '2026-12-06',
+      note: 'For new installs, the free plan covers 20 app-assisted orders per month. Monthly plans are Pro (US$7.49 for 125 orders), Scale (US$27 for 550), and Unlimited (US$57 with no order limit). Pro and Scale charge for extra orders. SMS fees may apply.',
+    },
+    website: 'https://timesact.com', listing: 'timesact-discount-pre-order',
     tags: ['Backorders', 'Deposits', 'Restock alerts'], sponsored: false,
   },
   {
@@ -137,7 +141,11 @@ export const additionalTools = [
     id: 'sufio', topic: 'invoices', name: 'Sufio',
     summary: 'Generate and send invoices and credit notes automatically, with support for payment reminders.',
     audience: 'B2B and international sellers that need automated paperwork and recurring invoice reminders.',
-    pricing: { from: 7, to: 129 }, website: 'https://sufio.com/sh/invoice/', listing: 'sufio',
+    pricing: {
+      from: 7, reviewed: '2026-12-06',
+      note: 'The Shopify App Store lists plans from US$7 to US$129 per month. Sufio Plus starts at US$499 and supports up to 10 Shopify Plus storefronts under one subscription.',
+    },
+    website: 'https://sufio.com/sh/invoice/', listing: 'sufio',
     tags: ['Invoices', 'Credit notes', 'Payment reminders'], sponsored: false,
   },
   {
@@ -172,7 +180,7 @@ export const additionalTools = [
     id: 'bird-pickup', topic: 'local-delivery', name: 'Bird Pickup & Delivery Date',
     summary: 'Offer a calendar for pickup, shipping, or delivery dates and time slots.',
     audience: 'Stores managing scheduled orders across online checkout and Shopify POS.',
-    pricing: { free: 'plan', from: 19.99, to: 99.99 }, website: 'https://birdchime.com', listing: 'store-pickup-and-delivery-date',
+    pricing: { free: 'plan', from: 19.99, to: 99.99, reviewed: '2026-12-06' }, website: 'https://birdchime.com', listing: 'store-pickup-and-delivery-date',
     tags: ['Delivery calendar', 'Store pickup', 'Shopify POS'], sponsored: false,
   },
   {

@@ -217,8 +217,8 @@ export const toolQuestions = {
     'Yes. EasyRoutes Local Delivery helps merchants plan routes, dispatch drivers, and collect proof of delivery. It fits teams that operate their own local delivery routes.'],
   buunto: ['Can a shopper choose a pickup date with Buunto?',
     'Yes. Buunto Delivery Date Picker lets shoppers schedule local delivery or click and collect. Check how the date picker displays for the products and pickup locations you use.'],
-  'bird-pickup': ['Does Bird support scheduling for merchants using Shopify POS?',
-    'Bird Pickup & Delivery Date lists scheduling for both Shopify checkout and POS. Verify which settings apply to the channels where your team takes orders.'],
+  'bird-pickup': ['Where can customers choose a pickup or delivery time with Bird?',
+    'Bird’s in-checkout date and time picker requires Shopify Plus and is available on Bird’s Scale plan at US$99.99 per month. Stores on other Shopify plans can offer the picker on the cart page. For in-person orders, Bird lists Shopify POS integration on Essential at US$19.99 per month.'],
   pickeasy: ['Can Pickeasy limit how many orders use the same pickup slot?',
     'Yes. Pickeasy lists order limits for scheduled pickup or delivery, along with blackout dates and postal-code rules. Check how limits apply across your store locations.'],
 };
