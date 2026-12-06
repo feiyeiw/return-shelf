@@ -581,7 +581,7 @@ await page('sponsor/index.html', {
         <p class="lede">Request a 30-day sponsored placement where merchants compare Shopify apps for the same task.</p>
         <div class="sponsor-actions">
           <a class="button" href="${escape(stripe || application.href)}">${stripe ? 'Pay with Stripe' : 'Apply on GitHub'}</a>
-          ${stripe ? '' : '<a class="text-link" href="mailto:hello@commerceshelf.com?subject=Commerce%20Shelf%20placement%20application">Apply by email</a>'}
+          ${stripe ? '' : '<!--email_off--><a class="text-link" href="mailto:hello@commerceshelf.com?subject=Commerce%20Shelf%20placement%20application">Apply by email</a><!--/email_off-->'}
           <a class="text-link" href="#application">See application details</a>
         </div>
       </header>
