@@ -26,7 +26,7 @@ The form sends only the submitted email to the server-side Resend Contacts API. 
 
 ## Sponsorship
 
-The sponsor page opens a public GitHub issue template for applications. To activate checkout after approving an offer, supply a live Stripe Payment Link in `STRIPE_PAYMENT_LINK` at build time, then redeploy. No Stripe API key is required. Approved listings can be marked as sponsored in the corresponding listings file.
+By default, the sponsor page accepts applications through a public GitHub issue template or by email. To activate checkout after approving an offer, supply a live Stripe Payment Link in `STRIPE_PAYMENT_LINK` at build time, then redeploy. With checkout active, the sponsor page shows the Stripe button and places the GitHub link in the application details. No Stripe API key is required. Approved listings can be marked as sponsored in the corresponding listings file.
 
 ## Setup services
 

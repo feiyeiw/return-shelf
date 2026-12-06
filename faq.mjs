@@ -234,6 +234,6 @@ export const sponsorQuestions = [
   ['How much does sponsorship cost?',
     'Commerce Shelf confirms pricing after reviewing the app and requested placement. The application lets you provide a preferred topic and start date.'],
   ['What should I include in a sponsor application?',
-    'Include the app name, Shopify App Store URL, preferred topic, the merchants it serves, and preferred start date. The application is a public GitHub issue.',
+    'Include the app name, Shopify App Store URL, preferred topic, the merchants it serves, and preferred start date. GitHub applications are public.',
     ['See the application checklist', '/sponsor/#application']],
 ];

@@ -580,7 +580,8 @@ await page('sponsor/index.html', {
         <h1>Get featured on Commerce Shelf.</h1>
         <p class="lede">Request a 30-day sponsored placement where merchants compare Shopify apps for the same task.</p>
         <div class="sponsor-actions">
-          <a class="button" href="${escape(stripe || application.href)}">${stripe ? 'Pay with Stripe' : 'Apply for placement'}</a>
+          <a class="button" href="${escape(stripe || application.href)}">${stripe ? 'Pay with Stripe' : 'Apply on GitHub'}</a>
+          ${stripe ? '' : '<a class="text-link" href="mailto:hello@commerceshelf.com?subject=Commerce%20Shelf%20placement%20application">Apply by email</a>'}
           <a class="text-link" href="#application">See application details</a>
         </div>
       </header>
@@ -613,7 +614,7 @@ await page('sponsor/index.html', {
           <li>Preferred topic and the merchants your app serves</li>
           <li>Preferred start date</li>
         </ul>
-        <p class="source-note">${stripe ? `<a class="text-link" href="${escape(application.href)}">Open the public application on GitHub</a>` : 'The application is a public GitHub issue.'}</p>
+        <p class="source-note">GitHub applications are public.${stripe ? ` <a class="text-link" href="${escape(application.href)}">Apply on GitHub</a>` : ''}</p>
         <p class="source-note"><a class="text-link" href="#faq">See sponsorship questions</a></p>
       </section>
     </div>
