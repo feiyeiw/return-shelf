@@ -520,7 +520,7 @@ for (const tool of tools) {
   const pricingReviewedLabel = new Date(pricingReviewed).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
   const appQuestions = [
     ...(specific ? [[...specific, source]] : []),
-    [`How much does ${tool.name} cost?`, pricingAnswer(tool), source],
+    [`How much does ${tool.name} cost?`, pricingAnswer(tool), tool.pricing?.source ?? source],
   ];
   await page(`tools/${tool.id}/index.html`, {
     title: `${tool.name} for Shopify`,

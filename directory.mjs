@@ -55,7 +55,12 @@ export const tools = [
     id: 'redo', category: 'portals', name: 'Redo',
     summary: 'Manage returns and claims in a shared portal with exchange tools and variant-level returns reporting.',
     audience: 'Shopify brands that want returns and claims in one place and need to identify products with frequent returns.',
-    pricing: { free: 'only', note: 'The Returns plan is listed as free. Other Redo modules are priced separately.' },
+    pricing: {
+      free: 'only',
+      reviewed: '2026-12-07',
+      note: 'The Shopify App Store lists Redo Returns as free. Under Coverage, Redo charges US$0 for software and optional fees paid by shoppers at checkout fund return shipping labels. Under Pay-per-transaction, the store pays per return or exchange and the coverage offer is absent from checkout. Redo’s public pricing page leaves the coverage fee and per-transaction rate unspecified.',
+      source: ['Redo returns pricing models', 'https://redo.com/landing-pages/returnsv5'],
+    },
     website: 'https://redo.com', listing: 'redo',
     tags: ['Returns portal', 'Claims', 'Analytics'], sponsored: false,
   },
