@@ -62,10 +62,10 @@ export const additionalTools = [
   },
   {
     id: 'track123', topic: 'tracking', name: 'Track123 Order Tracking',
-    summary: 'Give customers a branded tracking page with an interactive map and delivery estimates.',
+    summary: 'Give customers a branded tracking page with a shipment map. The Advanced plan adds an estimated delivery date widget.',
     audience: 'Merchants who want to make shipment progress easy for customers to read at a glance.',
-    pricing: { free: 'plan', from: 9, to: 49 }, website: 'https://www.track123.com', listing: 'track123',
-    tags: ['Tracking maps', 'Branded tracking', 'Delivery estimates'], sponsored: false,
+    pricing: { free: 'plan', from: 9, to: 49, reviewed: '2026-12-08' }, website: 'https://www.track123.com', listing: 'track123',
+    tags: ['Tracking maps', 'Branded tracking', 'Delivery date widget (Advanced)'], sponsored: false,
   },
   {
     id: 'aftership-tracking', topic: 'tracking', name: 'AfterShip Tracking & Returns',

@@ -186,7 +186,7 @@ export const toolQuestions = {
   '17track': ['Does 17TRACK support multilingual tracking pages?',
     '17TRACK Order Tracking lists multilingual tracking pages and email notifications on eligible plans. Compare the languages you need and the shipment allowance before selecting a plan.'],
   track123: ['Can Track123 show customers shipment progress on a map?',
-    'Yes. Track123 lists branded tracking pages with interactive maps and delivery estimates. Check a shipment from a carrier you regularly use to see which events it provides.'],
+    'Yes. Track123 offers interactive maps on tracking pages. The free Starter plan includes a branded tracking page for up to 50 orders per month. The estimated delivery date widget requires Advanced. The listed US$49 monthly tier includes 2,000 orders. The widget can show a carrier estimate when available or calculate a date using your own rules.'],
   'aftership-tracking': ['Can AfterShip Tracking help support teams find shipment exceptions?',
     'Yes. AfterShip Tracking & Returns lists exception monitoring across multiple carriers. Check the Tracking plan separately from its Returns and Shipping modules.'],
   'synctrack-tracking': ['Does Synctrack AI Order Tracking offer delivery estimates?',
