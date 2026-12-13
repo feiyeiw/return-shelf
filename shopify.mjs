@@ -110,7 +110,12 @@ export const additionalTools = [
     id: 'notify-me', topic: 'preorders', name: 'Notify Me! Back in Stock Alert',
     summary: 'Collect restock signups and add preorder, wishlist, and low-stock options to product pages.',
     audience: 'Stores that want to capture demand for sold-out products before deciding whether to open preorders.',
-    pricing: { free: 'plan', from: 9.9, to: 39.9 }, website: 'https://notify-me.io/', listing: 'preorder-back-in-stock',
+    pricing: {
+      free: 'plan', from: 19.9, reviewed: '2026-12-09',
+      note: 'Starter is the regular entry plan at US$19.90 per month. Eligible Shopify Basic stores in their first year can choose Kickstart at US$9.90 per month. Standard costs US$39.90 per month, and Rocket costs US$69.90 per month. The Lite plan is free.',
+      source: ['Notify Me! plan pricing', 'https://notify-me.io/pricing'],
+    },
+    website: 'https://notify-me.io/', listing: 'preorder-back-in-stock',
     tags: ['Waitlists', 'Wishlist', 'Restock alerts'], sponsored: false,
   },
   {
@@ -142,7 +147,12 @@ export const additionalTools = [
     id: 'oxilayer', topic: 'invoices', name: 'Oxilayer PDF Invoice Generator',
     summary: 'Create and send PDF invoices, packing slips, quotes, and credit notes from Shopify orders.',
     audience: 'Small teams that want multiple order document types from the same PDF generator.',
-    pricing: { free: 'plan', from: 12.99, to: 12.99 }, website: 'https://www.oxilayer.com/pdf-invoice', listing: 'pdf-printer',
+    pricing: {
+      free: 'plan', from: 12.99, to: 12.99, reviewed: '2026-12-10',
+      note: 'The free plan includes unlimited invoices and access to all orders. It can deliver invoices automatically through download links added to Shopify emails. Pro adds automatic emails with PDF attachments and bulk printing.',
+      source: ['Oxilayer plan pricing', 'https://www.oxilayer.com/pricing/shopify'],
+    },
+    website: 'https://www.oxilayer.com/pdf-invoice', listing: 'pdf-printer',
     tags: ['PDF invoices', 'Quotes', 'Credit notes'], sponsored: false,
   },
   {
